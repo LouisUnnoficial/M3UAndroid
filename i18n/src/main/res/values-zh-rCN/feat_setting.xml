@@ -1,59 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="feat_setting_placeholder_url">订阅链接</string>
+    <string name="feat_setting_external_extensions">外部扩展</string>
+    <string name="feat_setting_external_extensions_description">允许已安装的扩展连接到此应用</string>
     <string name="feat_setting_app_version">应用版本</string>
     <string name="feat_setting_label_subscribe">订阅</string>
-
     <string name="feat_setting_success_subscribe">订阅成功</string>
     <string name="feat_setting_failed_malformed_url">URL错误（%s）</string>
     <string name="feat_setting_error_empty_title">订阅名称为空</string>
     <string name="feat_setting_placeholder_title">订阅名称</string>
-    <string name="feat_setting_label_subscribing">订阅中…</string>
-
+    <string name="feat_setting_placeholder_url">订阅链接</string>
+    <string name="feat_setting_label_subscribing">正在订阅…</string>
     <string name="feat_setting_sync_mode_all">所有</string>
-    <string name="feat_setting_sync_mode_skip_favourite">绕过收藏夹</string>
+    <string name="feat_setting_sync_mode_keep">保留</string>
     <string name="feat_setting_sync_mode">同步策略</string>
-
     <string name="feat_setting_playlist_management">订阅管理</string>
+    <string name="feat_setting_playlist_your_playlists">你的播放列表</string>
+    <string name="feat_setting_playlist_no_playlists">还没有播放列表。添加一个即可开始观看。</string>
+    <plurals name="feat_setting_playlist_channel_count">
+        <item quantity="one">%1$d 个频道</item>
+        <item quantity="other">%1$d 个频道</item>
+    </plurals>
+    <string name="feat_setting_playlist_needs_attention">需要处理</string>
+    <string name="feat_setting_playlist_content_and_guide">内容与节目单</string>
+    <string name="feat_setting_playlist_data_and_recovery">数据与恢复</string>
+    <string name="feat_setting_playlist_add_description">通过链接、文件或媒体服务器新增订阅</string>
+    <string name="feat_setting_playlist_add_epg_source">添加节目单来源</string>
+    <string name="feat_setting_playlist_add_epg_source_description">使用 XMLTV 链接</string>
+    <string name="feat_setting_playlist_maintenance_in_progress">正在维护播放列表，暂时无法编辑。</string>
+    <string name="feat_setting_playlist_update_in_progress">正在添加或刷新播放列表…</string>
+    <string name="feat_setting_playlist_source_picker_title">选择来源</string>
+    <string name="feat_setting_playlist_source_picker_description">选择新增订阅的方式</string>
+    <string name="feat_setting_playlist_built_in_sources">内置来源</string>
+    <string name="feat_setting_playlist_providers">订阅服务</string>
+    <string name="feat_setting_playlist_source_m3u_description">从链接或文件新增订阅</string>
+    <string name="feat_setting_playlist_source_epg_description">从 XMLTV 链接新增节目单</string>
+    <string name="feat_setting_playlist_source_xtream_description">登录 Xtream Codes 服务器</string>
+    <plurals name="feat_setting_playlist_epg_source_count">
+        <item quantity="one">%1$d 个 EPG 来源</item>
+        <item quantity="other">%1$d 个 EPG 来源</item>
+    </plurals>
+    <plurals name="feat_setting_playlist_hidden_channel_count">
+        <item quantity="one">%1$d 个已屏蔽频道</item>
+        <item quantity="other">%1$d 个已屏蔽频道</item>
+    </plurals>
+    <plurals name="feat_setting_playlist_hidden_category_count">
+        <item quantity="one">%1$d 个已屏蔽分类</item>
+        <item quantity="other">%1$d 个已屏蔽分类</item>
+    </plurals>
+    <string name="feat_setting_playlist_manage_epg_description">管理节目单来源</string>
+    <string name="feat_setting_playlist_restore_hidden_channels_description">恢复你曾屏蔽的频道</string>
+    <string name="feat_setting_playlist_restore_hidden_categories_description">恢复你曾屏蔽的分类</string>
+    <string name="feat_setting_playlist_backup_description">备份会保存播放列表和频道，并可能包含服务器地址或访问参数。请将备份存放在安全位置。</string>
+    <string name="feat_setting_playlist_restore_description">从备份恢复播放列表和频道。订阅服务的登录信息不会恢复，之后需要重新登录这些账号。</string>
+    <string name="feat_setting_playlist_backup_filename">M3UAndroid_备份_%1$d.txt</string>
+    <string name="feat_setting_playlist_epg_sources_empty">暂无节目单来源</string>
+    <string name="feat_setting_playlist_hidden_channels_empty">暂无已屏蔽频道</string>
+    <string name="feat_setting_playlist_hidden_categories_empty">暂无已屏蔽分类</string>
+    <string name="feat_setting_playlist_file_access_failed">应用无法保留对此文件的访问权限。请重新选择该文件或使用其他位置。</string>
+    <string name="feat_setting_playlist_delete_epg_title">删除 EPG 来源？</string>
+    <string name="feat_setting_playlist_delete_epg_message">确定删除“%1$s”吗？使用此来源的播放列表将不再收到节目单更新。</string>
+    <string name="feat_setting_playlist_delete_epg_action_description">删除 EPG 来源 %1$s</string>
+    <string name="feat_setting_playlist_show_action">显示</string>
+    <string name="feat_setting_playlist_show_channel_action_description">显示已屏蔽频道 %1$s</string>
+    <string name="feat_setting_playlist_show_category_action_description">显示已屏蔽分类 %1$s</string>
     <string name="feat_setting_connect_timeout">最大超时时间</string>
     <string name="feat_setting_god_mode">上帝模式</string>
     <string name="feat_setting_god_mode_description">通过物理按键调节界面</string>
     <string name="feat_setting_experimental_mode">试验特性</string>
     <string name="feat_setting_experimental_mode_description">不稳定的功能可能引发致命错误</string>
-    <string name="feat_setting_label_hidden_streams">屏蔽的频道</string>
-    <string name="feat_setting_label_hidden_playlist_groups">屏蔽的播放列表分类</string>
+    <string name="feat_setting_label_epg_playlists">EPG 来源</string>
+    <string name="feat_setting_label_hidden_channels">已屏蔽频道</string>
+    <string name="feat_setting_label_hidden_playlist_groups">已屏蔽分类</string>
     <string name="feat_setting_label_add_playlist">新增订阅</string>
-    <string name="feat_setting_label_parse_from_clipboard">解析剪贴板</string>
+    <string name="feat_setting_label_parse_from_clipboard">从剪贴板粘贴</string>
     <string name="feat_setting_label_select_from_local_storage">选择文件</string>
     <string name="feat_setting_label_parse_from_disk">解析本地文件</string>
     <string name="feat_setting_clip_mode">视频裁剪模式</string>
     <string name="feat_setting_clip_mode_adaptive">自适应</string>
     <string name="feat_setting_clip_mode_clip">裁剪</string>
     <string name="feat_setting_clip_mode_stretched">拉伸</string>
-    <string name="feat_setting_auto_refresh">自动刷新</string>
-    <string name="feat_setting_auto_refresh_description">进入播放列表自动刷新</string>
-
-    <string name="feat_setting_always_television">电视模式</string>
-    <string name="feat_setting_always_television_description">会在应用重启时恢复</string>
-
+    <string name="feat_setting_auto_refresh_channels">自动刷新频道</string>
+    <string name="feat_setting_auto_refresh_channels_description">进入播放列表自动刷新</string>
     <string name="feat_setting_full_info_player">详细信息的播放器</string>
     <string name="feat_setting_full_info_player_description">播放器中展示更多的信息</string>
-
-    <string name="feat_setting_progress">拖动条</string>
-
-    <string name="feat_setting_initial_screen">初始界面</string>
+    <string name="feat_setting_slider">拖动条</string>
     <string name="feat_setting_no_picture_mode">无图模式</string>
     <string name="feat_setting_no_picture_mode_description">可能会对性能有所提升</string>
     <string name="feat_setting_system_setting">系统设置</string>
     <string name="feat_setting_script_management_import_js">导入Javascript</string>
     <string name="feat_setting_enqueue_subscribe">订阅任务已添加至队列</string>
+    <string name="feat_setting_subscription_status_queued">等待添加播放列表</string>
+    <string name="feat_setting_subscription_status_running">正在添加播放列表…</string>
+    <string name="feat_setting_subscription_status_succeeded">播放列表已添加</string>
+    <string name="feat_setting_subscription_status_failed">无法添加播放列表</string>
+    <string name="feat_setting_subscription_status_cancelled">已取消</string>
     <string name="feat_setting_dropbox">dropbox</string>
     <string name="feat_setting_project_about">关于项目</string>
-    <string name="feat_setting_local_storage">本地导入</string>
+    <string name="feat_setting_local_storage">使用本地文件</string>
     <string name="feat_setting_error_unselected_file">还未选择文件</string>
     <string name="feat_setting_error_blank_url">目标地址为空</string>
     <string name="feat_setting_use_dynamic_colors">动态配色</string>
     <string name="feat_setting_use_dynamic_colors_unavailable">仅在 Android 12 及更高版本可用</string>
+    <string name="feat_setting_colorful_background">炫彩背景</string>
+    <string name="feat_setting_restore_schemes">恢复主题</string>
     <string name="feat_setting_not_implementation">此功能当前版本不可用</string>
     <string name="feat_setting_zapping_mode">换台模式</string>
     <string name="feat_setting_zapping_mode_description">开启小窗预览而不是直接播放</string>
@@ -62,53 +111,189 @@
     <string name="feat_setting_screencast">投屏</string>
     <string name="feat_setting_screen_rotating">屏幕旋转</string>
     <string name="feat_setting_screen_rotating_description">只有当系统屏幕旋转解锁时可用</string>
-    <string name="feat_setting_optional_player_features">可选播放器功能</string>
+    <string name="feat_setting_optional_features">可选功能</string>
     <string name="feat_setting_unseen_limit">推荐许久未见的流媒体</string>
     <string name="feat_setting_reconnect_mode">自动重连</string>
     <string name="feat_setting_reconnect_mode_no">永不</string>
     <string name="feat_setting_reconnect_mode_retry">仅在失败时</string>
     <string name="feat_setting_reconnect_mode_reconnect">永远</string>
-
     <string name="feat_setting_appearance">外观</string>
     <string name="feat_setting_appearance_hint_edit_color">长按编辑颜色</string>
-
+    <string name="feat_setting_theme_parchment">暖纸</string>
+    <string name="feat_setting_theme_ink">暖墨</string>
     <string name="feat_setting_tunneling">隧道模式</string>
     <string name="feat_setting_tunneling_description">改善 4K/HDR 内容的播放</string>
     <string name="feat_setting_label_backup">备份</string>
     <string name="feat_setting_label_restore">恢复</string>
-
     <string name="feat_setting_canvas_dark">夜间</string>
     <string name="feat_setting_canvas_light">日间</string>
     <string name="feat_setting_canvas_apply">应用</string>
     <string name="feat_setting_canvas_reset">重制</string>
-
+    <string name="feat_setting_epg_clock_mode">12小时制节目单</string>
     <string name="feat_setting_remote_control">遥控器</string>
     <string name="feat_setting_remote_control_description">开启遥控电视的能力</string>
-
     <string name="feat_setting_remote_control_tv_side">遥控器</string>
     <string name="feat_setting_remote_control_tv_side_description">允许智能手机控制你的电视</string>
-
-    <string name="feat_setting_subscribe_for_tv">为电视订阅</string>
-
+    <string name="feat_setting_subscribe_for_tv">添加到电视</string>
+    <string name="feat_setting_remote_tv_not_connected">请先连接电视</string>
+    <string name="feat_setting_remote_subscribe_sent">已发送订阅到电视</string>
+    <string name="feat_setting_remote_subscribe_failed">电视订阅发送失败</string>
     <string name="feat_setting_backing_up">备份所有播放列表和频道中</string>
     <string name="feat_setting_restoring">恢复所有播放列表和频道中</string>
-
     <string name="feat_setting_follow_system_theme">跟随系统主题</string>
-
-    <string name="feat_setting_placeholder_basic_url">订阅地址</string>
+    <string name="feat_setting_placeholder_basic_url">服务器地址</string>
     <string name="feat_setting_placeholder_username">用户名</string>
     <string name="feat_setting_placeholder_password">密码</string>
-
     <string name="feat_setting_warning_xtream_takes_much_more_time">这可能会花费更久的时间</string>
-
     <string name="feat_setting_back_home">回到主页</string>
-
     <string name="feat_setting_always_replay">总是显示重播按钮</string>
-
-    <string name="feat_setting_clear_cache">清空缓存（%s）</string>
-
+    <string name="feat_setting_player_panel">播放器控制台</string>
+    <string name="feat_setting_player_panel_description">竖屏状态下上滑播放器</string>
+    <string name="feat_setting_cache">边播边存</string>
+    <string name="feat_setting_cache_description">此选项可能导致无法正常播放</string>
+    <string name="feat_setting_clear_cache">清空缓存</string>
     <string name="feat_setting_paging">分页加载频道</string>
     <string name="feat_setting_paging_description">
-        加载大量频道很有用，但是与此同时排序和分组会被禁用
+        加载大量频道很有用，但是与此同时分组会被禁用
     </string>
+    <string name="feat_setting_source_code">源代码</string>
+    <string name="feat_setting_placeholder_epg_title">EPG 名称</string>
+    <string name="feat_setting_error_empty_epg_title">EPG名称为空</string>
+    <string name="feat_setting_error_empty_epg">EPG链接为空</string>
+    <string name="feat_setting_placeholder_epg">EPG 链接</string>
+    <string name="feat_setting_epg_added">您可以随后将播放列表与 EPG 相关联</string>
+    <string name="feat_setting_randomly_in_favourite">随机播放只播放已收藏的频道</string>
+    <string name="feat_setting_codec_pack">解码器组件</string>
+    <string name="feat_setting_codec_pack_status">组件状态</string>
+    <string name="feat_setting_codec_pack_installed">已安装</string>
+    <string name="feat_setting_codec_pack_not_installed">未安装</string>
+    <string name="feat_setting_codec_pack_id">组件版本</string>
+    <string name="feat_setting_codec_pack_abi">设备 ABI</string>
+    <string name="feat_setting_codec_pack_abi_unknown">未知</string>
+    <string name="feat_setting_codec_pack_error">下载错误</string>
+    <string name="feat_setting_codec_pack_download">下载</string>
+    <string name="feat_setting_codec_pack_verify">重新校验</string>
+    <string name="feat_setting_codec_pack_refresh">刷新</string>
+    <string name="feat_setting_codec_pack_delete">删除已下载组件</string>
+    <string name="feat_setting_provider_credentials_required">请检查订阅服务的必填设置</string>
+    <string name="feat_setting_provider_added">已连接到订阅服务并导入直播频道</string>
+    <string name="feat_setting_provider_subscription_failed">无法连接或刷新此服务器</string>
+    <string name="feat_setting_provider_discovery_loading">正在加载可用服务…</string>
+    <string name="feat_setting_provider_discovery_empty">当前没有可用的订阅服务</string>
+    <string name="feat_setting_provider_discovery_failed">无法加载可用的订阅服务</string>
+    <string name="feat_setting_provider_discovery_retry">重试</string>
+    <string name="feat_setting_provider_selected_unavailable">所选订阅服务暂时不可用，填写内容已保留。请重试加载。</string>
+    <string name="feat_setting_provider_reauthentication_required">%1$s 需要重新登录</string>
+    <string name="feat_setting_provider_account_summary">%1$s · %2$s\n%3$s</string>
+    <string name="feat_setting_provider_reauthenticate">重新登录</string>
+    <string name="feat_setting_provider_owner_claim_notice">重新登录会将此订阅交由当前已启用的插件管理。请确认你信任该插件后再继续。</string>
+    <string name="feat_setting_provider_default_value">默认值：%1$s</string>
+    <string name="feat_setting_provider_value_default">使用默认值</string>
+    <string name="feat_setting_provider_value_not_set">不设置</string>
+    <string name="feat_setting_provider_value_true">开启</string>
+    <string name="feat_setting_provider_value_false">关闭</string>
+    <string name="feat_setting_provider_error_required">此项为必填项</string>
+    <string name="feat_setting_provider_error_too_long">输入内容过长</string>
+    <string name="feat_setting_provider_error_unsafe_value">请移除换行符或不可见控制字符</string>
+    <string name="feat_setting_provider_error_number">请输入有效数字</string>
+    <string name="feat_setting_provider_error_boolean">请选择开启或关闭</string>
+    <string name="feat_setting_provider_error_choice">请选择可用选项</string>
+    <string name="feat_setting_extension_error_network_origin">请输入不含路径、查询参数、片段或通配符的精确 HTTP(S) 源站</string>
+    <string name="feat_setting_data_source_provider">订阅服务</string>
+    <string name="feat_setting_provider_variant_automatic">自动检测</string>
+    <string name="feat_setting_provider_source_with_provider">%1$s — %2$s</string>
+    <string name="feat_setting_provider_choice_with_identifier">%1$s · %2$s</string>
+    <string name="feat_setting_provider_choice_with_identifier_description">%1$s；服务标识：%2$s</string>
+    <string name="feat_setting_data_source_selector_description">订阅来源，当前为：%1$s</string>
+    <string name="feat_setting_data_source_selector_with_identifier_description">订阅来源，当前为：%1$s；服务标识：%2$s</string>
+    <string name="feat_setting_extension_plugins">扩展插件</string>
+    <string name="feat_setting_extension_on_device">此设备上</string>
+    <string name="feat_setting_extension_details">插件详情</string>
+    <string name="feat_setting_extension_access">访问权限</string>
+    <string name="feat_setting_extension_capabilities">能力权限</string>
+    <string name="feat_setting_extension_network_access">网络访问</string>
+    <string name="feat_setting_extension_capability_summary">已授予 %1$s/%2$s 项</string>
+    <string name="feat_setting_extension_network_origin_summary">已批准 %1$s/%2$s 项</string>
+    <string name="feat_setting_extension_identity_summary">软件包、服务和签名证书</string>
+    <string name="feat_setting_extension_diagnostics">诊断</string>
+    <string name="feat_setting_extension_identity">插件身份</string>
+    <string name="feat_setting_extension_data_and_trust">数据与信任</string>
+    <string name="feat_setting_extension_support_and_details">支持与详情</string>
+    <string name="feat_setting_extension_package">软件包</string>
+    <string name="feat_setting_extension_service">服务</string>
+    <string name="feat_setting_extension_version">版本</string>
+    <string name="feat_setting_extension_certificate_sha256">证书 SHA-256</string>
+    <string name="feat_setting_extension_enable_external_hint">开启上方的“外部扩展”后即可管理已安装的插件。</string>
+    <string name="feat_setting_extension_no_plugins">未安装兼容的扩展插件</string>
+    <string name="feat_setting_extension_loading">正在加载扩展…</string>
+    <string name="feat_setting_extension_operation_refreshing">正在刷新扩展…</string>
+    <string name="feat_setting_extension_operation_enabling">正在启用扩展…</string>
+    <string name="feat_setting_extension_operation_reauthorizing">正在重新授权扩展…</string>
+    <string name="feat_setting_extension_operation_disabling">正在停用扩展…</string>
+    <string name="feat_setting_extension_operation_clearing_data">正在清除扩展数据…</string>
+    <string name="feat_setting_extension_operation_revoking_trust">正在取消对扩展的信任…</string>
+    <string name="feat_setting_extension_operation_other_in_progress">操作正在进行…</string>
+    <string name="feat_setting_extension_enable">启用</string>
+    <string name="feat_setting_extension_disable">停用</string>
+    <string name="feat_setting_extension_revoke">取消信任</string>
+    <string name="feat_setting_extension_forget_title">取消信任这个扩展？</string>
+    <string name="feat_setting_extension_forget_body">扩展将被停用，并删除它的设置、加密凭据和 EPG 缓存。订阅与频道状态会保留。</string>
+    <string name="feat_setting_extension_confirm_title">信任这个扩展？</string>
+    <string name="feat_setting_extension_confirm_identity">包名：%1$s\n证书 SHA-256：%2$s\n名称：%3$s\n开发者：%4$s\n版本：%5$s</string>
+    <string name="feat_setting_extension_requested_capabilities">请求的能力</string>
+    <string name="feat_setting_extension_network_origins">请求访问的网络源站</string>
+    <string name="feat_setting_extension_network_origins_declared">插件请求</string>
+    <string name="feat_setting_extension_network_origins_from_settings">来自设置</string>
+    <string name="feat_setting_extension_network_origin_settings_explanation">仅在保存对应设置时批准所填入的精确地址。</string>
+    <string name="feat_setting_extension_network_origin_settings_attention">设置中的一个或多个网络地址需要处理。</string>
+    <string name="feat_setting_extension_network_origin_state_approved">已批准</string>
+    <string name="feat_setting_extension_network_origin_state_approval_required">需要批准</string>
+    <string name="feat_setting_extension_network_origin_state_not_configured">未配置</string>
+    <string name="feat_setting_extension_network_origin_state_invalid">地址无效</string>
+    <string name="feat_setting_extension_network_origin_state_suspended">已暂时阻止</string>
+    <string name="feat_setting_extension_network_origin_state_unverified">等待验证</string>
+    <string name="feat_setting_extension_network_origin_settings">在以下设置中保存值时，将批准访问所填入的精确 HTTP(S) 源站：%1$s</string>
+    <string name="feat_setting_extension_network_origin_save_notice">保存此设置将批准扩展访问这里填入的精确 HTTP(S) 源站。不允许路径、通配符、查询参数或片段。</string>
+    <string name="feat_setting_extension_network_reauthorization_required">新请求源站的网络访问已被阻止，请重新授权：%1$s</string>
+    <string name="feat_setting_extension_signature_changed">签名证书已改变，扩展已被停用</string>
+    <string name="feat_setting_extension_not_installed">这个扩展已从设备移除。取消信任会同时删除它保存的数据。</string>
+    <string name="feat_setting_extension_state_enabled">已启用</string>
+    <string name="feat_setting_extension_state_disabled">已停用</string>
+    <string name="feat_setting_extension_state_incompatible">不兼容</string>
+    <string name="feat_setting_extension_state_unhealthy">异常（已隔离）</string>
+    <string name="feat_setting_extension_inspection_failed">无法检查此扩展。</string>
+    <string name="feat_setting_extension_settings">设置</string>
+    <string name="feat_setting_extension_settings_empty">此扩展没有可配置的设置项</string>
+    <string name="feat_setting_extension_settings_unavailable">扩展设置当前不可用。请确认扩展已启用，然后重试。</string>
+    <string name="feat_setting_extension_secret_configured">已配置；输入新值可替换</string>
+    <string name="feat_setting_extension_setting_save">保存</string>
+    <string name="feat_setting_extension_setting_clear">清除</string>
+    <string name="feat_setting_extension_field_required_description">%1$s，%2$s</string>
+    <string name="feat_setting_extension_action_field_description">%1$s：%2$s</string>
+    <string name="feat_setting_extension_choice_field_description">%2$s：%1$s</string>
+    <string name="feat_setting_extension_choice_field_required_description">%2$s：%1$s，%3$s</string>
+    <string name="feat_setting_extension_clear_data">清除数据</string>
+    <string name="feat_setting_extension_clear_data_title">清除插件数据？</string>
+    <string name="feat_setting_extension_clear_data_body">将删除设置、加密凭据和插件 EPG 缓存；订阅与频道状态会保留。</string>
+    <string name="feat_setting_extension_data_cleared">插件数据已清除</string>
+    <string name="feat_setting_extension_operation_failed">插件操作失败，请重试。</string>
+    <string name="feat_setting_extension_export_diagnostics">导出诊断</string>
+    <string name="feat_setting_extension_diagnostics_share_title">分享插件诊断</string>
+    <string name="feat_setting_extension_reauthorize">重新授权</string>
+    <string name="feat_setting_extension_certificate_repin">签名身份已变化。\n原 SHA-256：%1$s\n新 SHA-256：%2$s\n继续操作会删除已保存的凭据，并要求订阅服务账号重新登录。</string>
+    <string name="feat_setting_extension_capability_name_network">访问网络</string>
+    <string name="feat_setting_extension_capability_name_credential_read">使用已保存的登录信息</string>
+    <string name="feat_setting_extension_capability_name_credential_write">保存登录信息</string>
+    <string name="feat_setting_extension_capability_name_subscription_read">刷新订阅内容</string>
+    <string name="feat_setting_extension_capability_name_subscription_write">管理订阅</string>
+    <string name="feat_setting_extension_capability_name_playback_resolve">准备播放</string>
+    <string name="feat_setting_extension_capability_name_epg_read">添加节目单数据</string>
+    <string name="feat_setting_extension_capability_name_metadata_write">修改频道信息</string>
+    <string name="feat_setting_extension_capability_name_settings_contribute">添加插件设置</string>
+    <string name="feat_setting_extension_capability_name_search_read">添加搜索结果</string>
+    <string name="feat_setting_extension_capability_name_background_task">执行定期后台任务</string>
+    <string name="feat_setting_extension_capability_required">必要</string>
+    <string name="feat_setting_extension_capability_optional">可选</string>
+    <string name="feat_setting_extension_capability_granted">已授予</string>
+    <string name="feat_setting_extension_capability_not_granted">未授予</string>
 </resources>

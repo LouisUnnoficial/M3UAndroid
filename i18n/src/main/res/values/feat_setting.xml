@@ -1,116 +1,311 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="feat_setting_placeholder_url">playlist link</string>
+    <string name="feat_setting_external_extensions">External extensions</string>
+    <string name="feat_setting_external_extensions_description">Allow installed extensions to connect to the app</string>
     <string name="feat_setting_app_version">app version</string>
-    <string name="feat_setting_label_subscribe">subscribe</string>
+    <string name="feat_setting_label_subscribe">Subscribe</string>
     <string name="feat_setting_success_subscribe">subscribe successfully</string>
     <string name="feat_setting_failed_malformed_url">malformed url (%s)</string>
     <string name="feat_setting_error_empty_title">playlist name is empty</string>
-    <string name="feat_setting_placeholder_title">playlist name</string>
-    <string name="feat_setting_label_subscribing">subscribing</string>
+    <string name="feat_setting_placeholder_title">Playlist name</string>
+    <string name="feat_setting_placeholder_url">Playlist URL</string>
+    <string name="feat_setting_label_subscribing">Subscribing…</string>
     <string name="feat_setting_sync_mode_all">all</string>
-    <string name="feat_setting_sync_mode_skip_favourite">skip favourite</string>
+    <string name="feat_setting_sync_mode_keep">keep</string>
     <string name="feat_setting_sync_mode">synchronization strategy</string>
-    <string name="feat_setting_playlist_management">playlist management</string>
+    <string name="feat_setting_playlist_management">Playlist management</string>
+    <string name="feat_setting_playlist_your_playlists">Your playlists</string>
+    <string name="feat_setting_playlist_no_playlists">No playlists yet. Add one to start watching.</string>
+    <plurals name="feat_setting_playlist_channel_count">
+        <item quantity="one">%1$d channel</item>
+        <item quantity="few">%1$d channels</item>
+        <item quantity="other">%1$d channels</item>
+    </plurals>
+    <string name="feat_setting_playlist_needs_attention">Needs attention</string>
+    <string name="feat_setting_playlist_content_and_guide">Content and guide</string>
+    <string name="feat_setting_playlist_data_and_recovery">Data and recovery</string>
+    <string name="feat_setting_playlist_add_description">Add a playlist from a link, file, or media server</string>
+    <string name="feat_setting_playlist_add_epg_source">Add programme guide source</string>
+    <string name="feat_setting_playlist_add_epg_source_description">Use an XMLTV URL</string>
+    <string name="feat_setting_playlist_maintenance_in_progress">Playlist maintenance is in progress. Editing is temporarily unavailable.</string>
+    <string name="feat_setting_playlist_update_in_progress">Adding or refreshing a playlist…</string>
+    <string name="feat_setting_playlist_source_picker_title">Choose a source</string>
+    <string name="feat_setting_playlist_source_picker_description">Select how you want to add this playlist</string>
+    <string name="feat_setting_playlist_built_in_sources">Built-in sources</string>
+    <string name="feat_setting_playlist_providers">Providers</string>
+    <string name="feat_setting_playlist_source_m3u_description">Add a playlist from a link or file</string>
+    <string name="feat_setting_playlist_source_epg_description">Add a programme guide from an XMLTV URL</string>
+    <string name="feat_setting_playlist_source_xtream_description">Sign in to an Xtream Codes server</string>
+    <plurals name="feat_setting_playlist_epg_source_count">
+        <item quantity="one">%1$d EPG source</item>
+        <item quantity="few">%1$d EPG sources</item>
+        <item quantity="other">%1$d EPG sources</item>
+    </plurals>
+    <plurals name="feat_setting_playlist_hidden_channel_count">
+        <item quantity="one">%1$d hidden channel</item>
+        <item quantity="few">%1$d hidden channels</item>
+        <item quantity="other">%1$d hidden channels</item>
+    </plurals>
+    <plurals name="feat_setting_playlist_hidden_category_count">
+        <item quantity="one">%1$d hidden category</item>
+        <item quantity="few">%1$d hidden categories</item>
+        <item quantity="other">%1$d hidden categories</item>
+    </plurals>
+    <string name="feat_setting_playlist_manage_epg_description">Manage programme guide sources</string>
+    <string name="feat_setting_playlist_restore_hidden_channels_description">Restore channels you chose to hide</string>
+    <string name="feat_setting_playlist_restore_hidden_categories_description">Restore categories you chose to hide</string>
+    <string name="feat_setting_playlist_backup_description">Backups save your playlists and channels and may include server addresses or access details. Store them somewhere secure.</string>
+    <string name="feat_setting_playlist_restore_description">Restore playlists and channels from a backup. Provider sign-in details are not restored, so you must sign in to those accounts again.</string>
+    <string name="feat_setting_playlist_backup_filename">M3UAndroid_backup_%1$d.txt</string>
+    <string name="feat_setting_playlist_epg_sources_empty">No programme guide sources</string>
+    <string name="feat_setting_playlist_hidden_channels_empty">No hidden channels</string>
+    <string name="feat_setting_playlist_hidden_categories_empty">No hidden categories</string>
+    <string name="feat_setting_playlist_file_access_failed">The app couldn’t keep access to that file. Choose it again or use a different location.</string>
+    <string name="feat_setting_playlist_delete_epg_title">Delete EPG source?</string>
+    <string name="feat_setting_playlist_delete_epg_message">Delete “%1$s”? Playlists using it will no longer receive programme guide updates.</string>
+    <string name="feat_setting_playlist_delete_epg_action_description">Delete EPG source %1$s</string>
+    <string name="feat_setting_playlist_show_action">Show</string>
+    <string name="feat_setting_playlist_show_channel_action_description">Show hidden channel %1$s</string>
+    <string name="feat_setting_playlist_show_category_action_description">Show hidden category %1$s</string>
     <string name="feat_setting_connect_timeout">connect timeout</string>
     <string name="feat_setting_god_mode">god mode</string>
     <string name="feat_setting_god_mode_description">adjust layouts by physical volume buttons</string>
     <string name="feat_setting_experimental_mode">experimental mode</string>
     <string name="feat_setting_experimental_mode_description">unstable features can throw fatal errors</string>
-    <string name="feat_setting_label_hidden_streams">hidden streams</string>
-    <string name="feat_setting_label_hidden_playlist_groups">hidden playlist categories</string>
-    <string name="feat_setting_label_add_playlist">add playlist</string>
-    <string name="feat_setting_label_parse_from_clipboard">parse clipboard</string>
-    <string name="feat_setting_label_select_from_local_storage">select file</string>
+    <string name="feat_setting_label_epg_playlists">EPG sources</string>
+    <string name="feat_setting_label_hidden_channels">Hidden channels</string>
+    <string name="feat_setting_label_hidden_playlist_groups">Hidden categories</string>
+    <string name="feat_setting_label_add_playlist">Add playlist</string>
+    <string name="feat_setting_label_parse_from_clipboard">Paste from clipboard</string>
+    <string name="feat_setting_label_select_from_local_storage">Select file</string>
     <string name="feat_setting_label_parse_from_disk">parse file</string>
     <string name="feat_setting_clip_mode">video clip mode</string>
     <string name="feat_setting_clip_mode_adaptive">adaptive</string>
     <string name="feat_setting_clip_mode_clip">clip</string>
     <string name="feat_setting_clip_mode_stretched">stretched</string>
-    <string name="feat_setting_auto_refresh">auto refresh</string>
-    <string name="feat_setting_auto_refresh_description">automatically refreshed when enter the playlist</string>
-
-    <string name="feat_setting_always_television">always television</string>
-    <string name="feat_setting_always_television_description">will be restored when the app is restarted</string>
-
+    <string name="feat_setting_auto_refresh_channels">auto refresh channels</string>
+    <string name="feat_setting_auto_refresh_channels_description">automatically refreshed when enter the channel</string>
     <string name="feat_setting_full_info_player">full information player</string>
     <string name="feat_setting_full_info_player_description">display more information in the player</string>
-    <string name="feat_setting_progress">seek bar</string>
-    <string name="feat_setting_initial_screen">initial Screen</string>
+    <string name="feat_setting_slider">slider</string>
     <string name="feat_setting_no_picture_mode">no picture mode</string>
     <string name="feat_setting_no_picture_mode_description">may improve performance</string>
     <string name="feat_setting_system_setting">system setting</string>
     <string name="feat_setting_script_management_import_js">import Javascript</string>
     <string name="feat_setting_enqueue_subscribe">a subscription task has been added to the queue</string>
+    <string name="feat_setting_subscription_status_queued">Waiting to add playlist</string>
+    <string name="feat_setting_subscription_status_running">Adding playlist…</string>
+    <string name="feat_setting_subscription_status_succeeded">Playlist added</string>
+    <string name="feat_setting_subscription_status_failed">Couldn’t add playlist</string>
+    <string name="feat_setting_subscription_status_cancelled">Cancelled</string>
+    <string name="feat_setting_provider_credentials_required">check the required provider settings</string>
+    <string name="feat_setting_provider_added">Connected to the provider and imported its live TV channels.</string>
+    <string name="feat_setting_provider_subscription_failed">could not connect to or refresh this server</string>
+    <string name="feat_setting_provider_discovery_loading">Loading available providers…</string>
+    <string name="feat_setting_provider_discovery_empty">No subscription providers are available.</string>
+    <string name="feat_setting_provider_discovery_failed">Available providers could not be loaded.</string>
+    <string name="feat_setting_provider_discovery_retry">Try again</string>
+    <string name="feat_setting_provider_selected_unavailable">The selected provider is temporarily unavailable. Your entries are kept; try loading providers again.</string>
+    <string name="feat_setting_provider_reauthentication_required">%1$s needs you to sign in again</string>
+    <string name="feat_setting_provider_account_summary">%1$s · %2$s\n%3$s</string>
+    <string name="feat_setting_provider_reauthenticate">Sign in again</string>
+    <string name="feat_setting_provider_owner_claim_notice">Signing in assigns this subscription to the currently enabled extension. Continue only if you trust that extension.</string>
+    <string name="feat_setting_provider_default_value">Default: %1$s</string>
+    <string name="feat_setting_provider_value_default">Use default</string>
+    <string name="feat_setting_provider_value_not_set">Not set</string>
+    <string name="feat_setting_provider_value_true">On</string>
+    <string name="feat_setting_provider_value_false">Off</string>
+    <string name="feat_setting_provider_error_required">This setting is required</string>
+    <string name="feat_setting_provider_error_too_long">This value is too long</string>
+    <string name="feat_setting_provider_error_unsafe_value">Remove line breaks or invisible control characters</string>
+    <string name="feat_setting_provider_error_number">Enter a valid number</string>
+    <string name="feat_setting_provider_error_boolean">Choose On or Off</string>
+    <string name="feat_setting_provider_error_choice">Choose one of the available options</string>
+    <string name="feat_setting_extension_error_network_origin">Enter an exact HTTP(S) origin without a path, query, fragment, or wildcard</string>
     <string name="feat_setting_dropbox">dropbox</string>
     <string name="feat_setting_project_about">about project</string>
-    <string name="feat_setting_local_storage">local storage</string>
+    <string name="feat_setting_local_storage">Use a local file</string>
     <string name="feat_setting_error_unselected_file">no file selected yet</string>
     <string name="feat_setting_error_blank_url">blank url</string>
     <string name="feat_setting_use_dynamic_colors">dynamic colors</string>
     <string name="feat_setting_use_dynamic_colors_unavailable">it is available on Android 12 and above</string>
+    <string name="feat_setting_colorful_background">colorful background</string>
+    <string name="feat_setting_restore_schemes">restore schemes</string>
     <string name="feat_setting_not_implementation">this feature is not available for current version</string>
     <string name="feat_setting_zapping_mode">zapping mode</string>
-    <string name="feat_setting_zapping_mode_description">quick preview before playing stream</string>
+    <string name="feat_setting_zapping_mode_description">quick preview before playing channel</string>
     <string name="feat_setting_gesture_brightness">brightness gesture</string>
     <string name="feat_setting_gesture_volume">volume gesture</string>
     <string name="feat_setting_screencast">screencast</string>
     <string name="feat_setting_screen_rotating">screen rotating</string>
     <string name="feat_setting_screen_rotating_description">available when system rotating is unlocked</string>
-    <string name="feat_setting_optional_player_features">optional player features</string>
-    <string name="feat_setting_unseen_limit">recommend long-unseen favorite streams</string>
+    <string name="feat_setting_optional_features">optional features</string>
+    <string name="feat_setting_unseen_limit">recommend long-unseen favorite channels</string>
     <string name="feat_setting_reconnect_mode">auto reconnect</string>
     <string name="feat_setting_reconnect_mode_no">never</string>
     <string name="feat_setting_reconnect_mode_retry">only when failed</string>
     <string name="feat_setting_reconnect_mode_reconnect">always</string>
-
     <string name="feat_setting_appearance">appearance</string>
     <string name="feat_setting_appearance_hint_edit_color">long press to edit color</string>
-
+    <string name="feat_setting_theme_parchment">Parchment</string>
+    <string name="feat_setting_theme_ink">Ink</string>
     <string name="feat_setting_tunneling">tunneling mode</string>
     <string name="feat_setting_tunneling_description">improve playback of 4K/HDR content</string>
-    <string name="feat_setting_label_backup">backup</string>
-    <string name="feat_setting_label_restore">restore</string>
-
+    <string name="feat_setting_label_backup">Back up</string>
+    <string name="feat_setting_label_restore">Restore</string>
     <string name="feat_setting_canvas_dark">dark</string>
     <string name="feat_setting_canvas_light">light</string>
     <string name="feat_setting_canvas_apply">apply</string>
     <string name="feat_setting_canvas_reset">reset</string>
-
+    <string name="feat_setting_epg_clock_mode">programme 12h clock mode</string>
     <string name="feat_setting_remote_control">remote control</string>
     <string name="feat_setting_remote_control_description">turn on the ability to remotely control your TV</string>
-
     <string name="feat_setting_remote_control_tv_side">remote control</string>
     <string name="feat_setting_remote_control_tv_side_description">allow smartphones to control your TV</string>
-
-    <string name="feat_setting_subscribe_for_tv">for television</string>
-
+    <string name="feat_setting_subscribe_for_tv">Add to TV</string>
+    <string name="feat_setting_remote_tv_not_connected">Connect to a TV first.</string>
+    <string name="feat_setting_remote_subscribe_sent">Sent subscription to TV.</string>
+    <string name="feat_setting_remote_subscribe_failed">Remote TV subscription failed.</string>
     <string name="feat_setting_backing_up">backing up all playlists and channels</string>
     <string name="feat_setting_restoring">restoring all playlists and channels</string>
-
     <string name="feat_setting_follow_system_theme">follow system theme</string>
-
     <string name="feat_setting_data_source_m3u" translatable="false">M3U</string>
+    <string name="feat_setting_data_source_epg" translatable="false">EPG</string>
     <string name="feat_setting_data_source_xtream" translatable="false">Xtream</string>
     <string name="feat_setting_data_source_emby" translatable="false">Emby</string>
+    <string name="feat_setting_data_source_jellyfin" translatable="false">Jellyfin</string>
+    <string name="feat_setting_data_source_provider">Provider</string>
+    <string name="feat_setting_provider_variant_automatic">Automatic</string>
+    <string name="feat_setting_provider_source_with_provider">%1$s — %2$s</string>
+    <string name="feat_setting_provider_choice_with_identifier">%1$s · %2$s</string>
+    <string name="feat_setting_provider_choice_with_identifier_description">%1$s. Provider ID: %2$s</string>
+    <string name="feat_setting_data_source_selector_description">Subscription source. Current: %1$s</string>
+    <string name="feat_setting_data_source_selector_with_identifier_description">Subscription source. Current: %1$s. Provider ID: %2$s</string>
+    <string name="feat_setting_extension_plugins">Extension plugins</string>
+    <string name="feat_setting_extension_on_device">On this device</string>
+    <string name="feat_setting_extension_details">Plugin details</string>
+    <string name="feat_setting_extension_access">Access</string>
+    <string name="feat_setting_extension_capabilities">Capabilities</string>
+    <string name="feat_setting_extension_network_access">Network access</string>
+    <string name="feat_setting_extension_capability_summary">%1$s of %2$s granted</string>
+    <string name="feat_setting_extension_network_origin_summary">%1$s of %2$s approved</string>
+    <string name="feat_setting_extension_identity_summary">Package, service, and signing certificate</string>
+    <string name="feat_setting_extension_diagnostics">Diagnostics</string>
+    <string name="feat_setting_extension_identity">Plugin identity</string>
+    <string name="feat_setting_extension_data_and_trust">Data and trust</string>
+    <string name="feat_setting_extension_support_and_details">Support and details</string>
+    <string name="feat_setting_extension_package">Package</string>
+    <string name="feat_setting_extension_service">Service</string>
+    <string name="feat_setting_extension_version">Version</string>
+    <string name="feat_setting_extension_certificate_sha256">Certificate SHA-256</string>
+    <string name="feat_setting_extension_enable_external_hint">Turn on External extensions above to manage installed plugins.</string>
+    <string name="feat_setting_extension_no_plugins">No compatible extension plugins are installed</string>
+    <string name="feat_setting_extension_loading">Loading extensions…</string>
+    <string name="feat_setting_extension_operation_refreshing">Refreshing extensions…</string>
+    <string name="feat_setting_extension_operation_enabling">Enabling the extension…</string>
+    <string name="feat_setting_extension_operation_reauthorizing">Reauthorizing the extension…</string>
+    <string name="feat_setting_extension_operation_disabling">Disabling the extension…</string>
+    <string name="feat_setting_extension_operation_clearing_data">Clearing extension data…</string>
+    <string name="feat_setting_extension_operation_revoking_trust">Revoking trust in the extension…</string>
+    <string name="feat_setting_extension_operation_other_in_progress">Operation in progress…</string>
+    <string name="feat_setting_extension_enable">Enable</string>
+    <string name="feat_setting_extension_disable">Disable</string>
+    <string name="feat_setting_extension_revoke">Forget trust</string>
+    <string name="feat_setting_extension_forget_title">Forget this extension?</string>
+    <string name="feat_setting_extension_forget_body">The extension will be disabled, and its settings, encrypted secrets, and EPG cache will be deleted. Subscriptions and channel state will be kept.</string>
+    <string name="feat_setting_extension_confirm_title">Trust this extension?</string>
+    <string name="feat_setting_extension_confirm_identity">Package: %1$s\nCertificate SHA-256: %2$s\nName: %3$s\nDeveloper: %4$s\nVersion: %5$s</string>
+    <string name="feat_setting_extension_requested_capabilities">Requested capabilities</string>
+    <string name="feat_setting_extension_network_origins">Requested network origins</string>
+    <string name="feat_setting_extension_network_origins_declared">Requested by plugin</string>
+    <string name="feat_setting_extension_network_origins_from_settings">From settings</string>
+    <string name="feat_setting_extension_network_origin_settings_explanation">Each address is approved only when you save its setting.</string>
+    <string name="feat_setting_extension_network_origin_settings_attention">One or more network addresses from Settings need your attention.</string>
+    <string name="feat_setting_extension_network_origin_state_approved">Approved</string>
+    <string name="feat_setting_extension_network_origin_state_approval_required">Approval required</string>
+    <string name="feat_setting_extension_network_origin_state_not_configured">Not configured</string>
+    <string name="feat_setting_extension_network_origin_state_invalid">Invalid address</string>
+    <string name="feat_setting_extension_network_origin_state_suspended">Temporarily blocked</string>
+    <string name="feat_setting_extension_network_origin_state_unverified">Awaiting verification</string>
+    <string name="feat_setting_extension_network_origin_settings">Saving a value in these settings approves that exact HTTP(S) origin: %1$s</string>
+    <string name="feat_setting_extension_network_origin_save_notice">Saving this setting approves network access to the exact HTTP(S) origin entered here. Paths, wildcards, queries, and fragments are not allowed.</string>
+    <string name="feat_setting_extension_network_reauthorization_required">Network access to newly requested origins is blocked until you reauthorize: %1$s</string>
+    <string name="feat_setting_extension_signature_changed">Signing certificate changed; this extension is disabled</string>
+    <string name="feat_setting_extension_not_installed">This extension was removed from the device. Forgetting its trust will also delete its saved data.</string>
+    <string name="feat_setting_extension_state_enabled">Enabled</string>
+    <string name="feat_setting_extension_state_disabled">Disabled</string>
+    <string name="feat_setting_extension_state_incompatible">Incompatible</string>
+    <string name="feat_setting_extension_state_unhealthy">Unhealthy (isolated)</string>
+    <string name="feat_setting_extension_inspection_failed">Couldn’t inspect this extension.</string>
+    <string name="feat_setting_extension_settings">Settings</string>
+    <string name="feat_setting_extension_settings_empty">This extension has no configurable settings</string>
+    <string name="feat_setting_extension_settings_unavailable">Extension settings are currently unavailable. Make sure the extension is enabled, then try again.</string>
+    <string name="feat_setting_extension_secret_configured">Configured; enter a new value to replace it</string>
+    <string name="feat_setting_extension_setting_save">Save</string>
+    <string name="feat_setting_extension_setting_clear">Clear</string>
+    <string name="feat_setting_extension_field_required_description">%1$s, %2$s</string>
+    <string name="feat_setting_extension_action_field_description">%1$s: %2$s</string>
+    <string name="feat_setting_extension_choice_field_description">%2$s: %1$s</string>
+    <string name="feat_setting_extension_choice_field_required_description">%2$s: %1$s, %3$s</string>
+    <string name="feat_setting_extension_clear_data">Clear data</string>
+    <string name="feat_setting_extension_clear_data_title">Clear extension data?</string>
+    <string name="feat_setting_extension_clear_data_body">Settings, encrypted secrets, and extension EPG cache will be removed. Subscriptions and your channel state will be kept.</string>
+    <string name="feat_setting_extension_data_cleared">Extension data cleared</string>
+    <string name="feat_setting_extension_operation_failed">Extension operation failed. Try again.</string>
+    <string name="feat_setting_extension_export_diagnostics">Export diagnostics</string>
+    <string name="feat_setting_extension_diagnostics_share_title">Share extension diagnostics</string>
+    <string name="feat_setting_extension_reauthorize">Reauthorize</string>
+    <string name="feat_setting_extension_certificate_repin">Signing identity changed.\nPrevious SHA-256: %1$s\nNew SHA-256: %2$s\nContinuing deletes saved credentials and requires provider accounts to sign in again.</string>
+    <string name="feat_setting_extension_capability_name_network">Network access</string>
+    <string name="feat_setting_extension_capability_name_credential_read">Use saved sign-in details</string>
+    <string name="feat_setting_extension_capability_name_credential_write">Save sign-in details</string>
+    <string name="feat_setting_extension_capability_name_subscription_read">Refresh subscription content</string>
+    <string name="feat_setting_extension_capability_name_subscription_write">Manage subscriptions</string>
+    <string name="feat_setting_extension_capability_name_playback_resolve">Prepare playback</string>
+    <string name="feat_setting_extension_capability_name_epg_read">Add programme guide data</string>
+    <string name="feat_setting_extension_capability_name_metadata_write">Change channel information</string>
+    <string name="feat_setting_extension_capability_name_settings_contribute">Add plugin settings</string>
+    <string name="feat_setting_extension_capability_name_search_read">Add search results</string>
+    <string name="feat_setting_extension_capability_name_background_task">Run periodic background tasks</string>
+    <string name="feat_setting_extension_capability_required">required</string>
+    <string name="feat_setting_extension_capability_optional">optional</string>
+    <string name="feat_setting_extension_capability_granted">granted</string>
+    <string name="feat_setting_extension_capability_not_granted">not granted</string>
     <string name="feat_setting_data_source_dropbox" translatable="false">Dropbox</string>
-    <string name="feat_setting_data_source_aliyun" translatable="false">Aliyun</string>
-
-    <string name="feat_setting_placeholder_basic_url">address</string>
-    <string name="feat_setting_placeholder_username">username</string>
-    <string name="feat_setting_placeholder_password">password</string>
-
+    <string name="feat_setting_placeholder_basic_url">Server address</string>
+    <string name="feat_setting_placeholder_username">Username</string>
+    <string name="feat_setting_placeholder_password">Password</string>
     <string name="feat_setting_warning_xtream_takes_much_more_time">it may take much more time</string>
-
     <string name="feat_setting_back_home">back home</string>
-
     <string name="feat_setting_always_replay">always show replay button</string>
-
-    <string name="feat_setting_clear_cache">clear cache (%s)</string>
-
+    <string name="feat_setting_player_panel">player panel</string>
+    <string name="feat_setting_player_panel_description">swipe up the player to expand it in portrait mode</string>
+    <string name="feat_setting_cache">cache while playing</string>
+    <string name="feat_setting_cache_description">this option may prevent normal playback</string>
+    <string name="feat_setting_clear_cache">clear cache</string>
     <string name="feat_setting_paging">paging channels</string>
     <string name="feat_setting_paging_description">
         useful for large amounts of channels,
-        but sorting and grouping will be disabled at the same time
+        but grouping will be disabled at the same time
     </string>
+    <string name="feat_setting_source_code">source code</string>
+    <string name="feat_setting_compact_dimension">compact dimension</string>
+    <string name="feat_setting_placeholder_epg_title">EPG name</string>
+    <string name="feat_setting_error_empty_epg_title">epg name is empty</string>
+    <string name="feat_setting_error_empty_epg">epg link is empty</string>
+    <string name="feat_setting_placeholder_epg">EPG URL</string>
+    <string name="feat_setting_epg_added">you can then associate the playlist with the EPG</string>
+    <string name="feat_setting_randomly_in_favourite">play randomly only from favourite</string>
+    <string name="feat_setting_codec_pack">decoder components</string>
+    <string name="feat_setting_codec_pack_status">component status</string>
+    <string name="feat_setting_codec_pack_installed">installed</string>
+    <string name="feat_setting_codec_pack_not_installed">not installed</string>
+    <string name="feat_setting_codec_pack_id">component version</string>
+    <string name="feat_setting_codec_pack_abi">device ABI</string>
+    <string name="feat_setting_codec_pack_abi_unknown">unknown</string>
+    <string name="feat_setting_codec_pack_error">download error</string>
+    <string name="feat_setting_codec_pack_download">download</string>
+    <string name="feat_setting_codec_pack_verify">verify again</string>
+    <string name="feat_setting_codec_pack_refresh">refresh</string>
+    <string name="feat_setting_codec_pack_delete">delete downloaded components</string>
 </resources>

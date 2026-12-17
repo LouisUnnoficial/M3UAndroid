@@ -6,6 +6,7 @@ import android.app.NotificationManager
 import android.content.Context
 import android.media.AudioManager
 import android.net.nsd.NsdManager
+import android.net.wifi.WifiManager
 import androidx.core.app.NotificationManagerCompat
 import androidx.media3.database.StandaloneDatabaseProvider
 import androidx.media3.datasource.DefaultDataSource
@@ -14,18 +15,17 @@ import androidx.media3.datasource.cache.LeastRecentlyUsedCacheEvictor
 import androidx.media3.datasource.cache.SimpleCache
 import androidx.media3.exoplayer.offline.DownloadManager
 import androidx.work.WorkManager
-import com.m3u.core.architecture.TraceFileProvider
-import com.m3u.core.architecture.logger.Logger
-import com.m3u.data.repository.logger.MessageLogger
-import com.m3u.data.repository.logger.StubLogger
+import com.m3u.core.foundation.architecture.FileProvider
+import com.m3u.core.foundation.architecture.preferences.Settings
+import com.m3u.core.foundation.architecture.preferences.settings
+import com.m3u.data.service.internal.DPadReactionServiceImpl
+import com.m3u.data.service.internal.FileProviderImpl
 import com.m3u.data.service.internal.MessagerImpl
-import com.m3u.data.service.internal.PlayerManagerV2Impl
-import com.m3u.data.service.internal.RemoteDirectionServiceImpl
-import com.m3u.data.service.internal.TraceFileProviderImpl
-import com.m3u.data.television.http.HttpServer
-import com.m3u.data.television.http.internal.HttpServerImpl
-import com.m3u.data.television.nsd.NsdDeviceManager
-import com.m3u.data.television.nsd.internal.NsdDeviceManagerImpl
+import com.m3u.data.service.internal.PlayerManagerImpl
+import com.m3u.data.tv.http.HttpServer
+import com.m3u.data.tv.http.HttpServerImpl
+import com.m3u.data.tv.nsd.NsdDeviceManager
+import com.m3u.data.tv.nsd.NsdDeviceManagerImpl
 import dagger.Binds
 import dagger.Module
 import dagger.Provides
@@ -41,7 +41,7 @@ import javax.inject.Singleton
 internal interface BindServicesModule {
     @Binds
     @Singleton
-    fun bindPlayerManagerV2(impl: PlayerManagerV2Impl): PlayerManagerV2
+    fun bindPlayerManager(impl: PlayerManagerImpl): PlayerManager
 
     @Binds
     @Singleton
@@ -49,16 +49,11 @@ internal interface BindServicesModule {
 
     @Binds
     @Singleton
-    fun bindTraceFileProvider(provider: TraceFileProviderImpl): TraceFileProvider
+    fun bindFileProvider(provider: FileProviderImpl): FileProvider
 
     @Binds
     @Singleton
-    fun bindCommonLogger(logger: StubLogger): Logger
-
-    @Binds
-    @Singleton
-    @Logger.MessageImpl
-    fun bindMessageLogger(logger: MessageLogger): Logger
+    fun bindDPadReactionService(service: DPadReactionServiceImpl): DPadReactionService
 
     @Binds
     @Singleton
@@ -67,10 +62,6 @@ internal interface BindServicesModule {
     @Binds
     @Singleton
     fun bindHttpServer(server: HttpServerImpl): HttpServer
-
-    @Binds
-    @Singleton
-    fun bindRemoteDirectionService(service: RemoteDirectionServiceImpl): RemoteDirectionService
 }
 
 @Module
@@ -102,9 +93,21 @@ object ProvidedServicesModule {
 
     @Provides
     @Singleton
+    fun provideWifiManager(@ApplicationContext context: Context): WifiManager {
+        return context.applicationContext.getSystemService(Context.WIFI_SERVICE) as WifiManager
+    }
+
+    @Provides
+    @Singleton
     fun provideDatabaseProvider(
         @ApplicationContext context: Context
     ): StandaloneDatabaseProvider = StandaloneDatabaseProvider(context)
+
+    @Provides
+    @Singleton
+    fun provideSettings(
+        @ApplicationContext context: Context
+    ): Settings = context.settings
 
     @Provides
     @Singleton

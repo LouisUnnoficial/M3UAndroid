@@ -1,25 +1,119 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="ui_title_foryou">M3U</string>
-    <string name="ui_title_favourite">Favourite</string>
+    <string name="ui_title_favourite">Favorite</string>
     <string name="ui_title_setting">Settings</string>
-
     <string name="ui_destination_foryou">For You</string>
-    <string name="ui_destination_favourite">Favourite</string>
+    <string name="ui_destination_favourite">Favorite</string>
     <string name="ui_destination_setting">Settings</string>
-
+    <string name="ui_destination_playlist">Playlist</string>
+    <string name="tv_home_title">M3U TV</string>
+    <string name="tv_home_subtitle">A focused living-room player for playlists, channels, favorites, and quick resume.</string>
+    <string name="tv_action_resume">Resume watching</string>
+    <string name="tv_action_open_library">Open library</string>
+    <string name="tv_action_play">Play</string>
+    <string name="tv_action_pause">Pause</string>
+    <string name="tv_action_close_player">Close player</string>
+    <string name="tv_section_playlists">Playlists</string>
+    <string name="tv_section_playlists_hint">Choose a source and browse channels with the remote.</string>
+    <string name="tv_section_recent_channels">Now on deck</string>
+    <string name="tv_section_recent_channels_hint">Recently loaded channels from the selected playlist.</string>
+    <string name="tv_library_title">Library</string>
+    <string name="tv_library_subtitle">All available playlists and channels.</string>
+    <string name="tv_favorites_title">Favorites</string>
+    <string name="tv_favorites_subtitle">Fast access to channels you marked for the sofa.</string>
+    <string name="tv_settings_title">TV status</string>
+    <string name="tv_settings_subtitle">A compact overview for the TV build.</string>
+    <string name="tv_extensions_subtitle">Installed local APK extensions and their trust status.</string>
+    <string name="tv_extensions_enable_developer_mode">Enable developer extensions</string>
+    <string name="tv_extensions_disable_developer_mode">Disable developer extensions</string>
+    <string name="tv_metric_playlists">Playlists</string>
+    <string name="tv_metric_channels">Channels</string>
+    <string name="tv_metric_favorites">Favorites</string>
+    <plurals name="tv_channel_count">
+        <item quantity="one">%1$d channel</item>
+        <item quantity="other">%1$d channels</item>
+    </plurals>
+    <string name="tv_library_summary">%1$d playlists · %2$d channels</string>
+    <plurals name="tv_playlist_label">
+        <item quantity="one">%1$s · %2$d channel</item>
+        <item quantity="other">%1$s · %2$d channels</item>
+    </plurals>
+    <string name="tv_playlist_type_series">Series</string>
+    <string name="tv_playlist_type_vod">VOD</string>
+    <string name="tv_empty_recent_title">Nothing played yet</string>
+    <string name="tv_empty_recent_subtitle">Pick a playlist to start watching.</string>
+    <string name="tv_empty_library_title">No playlists yet</string>
+    <string name="tv_empty_library_subtitle">Add a playlist from the phone app or restore a backup first.</string>
+    <string name="tv_empty_library_phone_hint">Add sources on your phone</string>
+    <string name="tv_empty_library_restore_hint">Restore a backup</string>
+    <string name="tv_empty_library_panel_title">Ready for sources</string>
+    <string name="tv_empty_library_panel_subtitle">Your channels and favorites will fill this screen once a playlist is available.</string>
+    <string name="tv_empty_library_step_sources">Add one or more playlist sources</string>
+    <string name="tv_empty_library_step_sync">Refresh or restore your library</string>
+    <string name="tv_empty_library_step_watch">Start watching from the sofa</string>
     <string name="ui_error_unknown">unknown error</string>
     <string name="ui_cd_top_bar_on_back_pressed">back</string>
-
-    <string name="ui_theme_card_left">ho</string>
-    <string name="ui_theme_card_right">la</string>
-
+    <string name="ui_search_placeholder">Search channels and providers</string>
+    <string name="ui_theme_card_left">Did you know?</string>
+    <string name="ui_theme_card_right">We will save your watching progress and resume it next time you play</string>
     <string name="ui_sort">Sort</string>
     <string name="ui_sort_asc">A-Z</string>
     <string name="ui_sort_desc">Z-A</string>
     <string name="ui_sort_recently">Recently</string>
+    <string name="ui_sort_mixed">Mixed</string>
     <string name="ui_sort_never_played">never played</string>
     <string name="ui_sort_unspecified">Unspecified</string>
-
     <string name="ui_connect">Connect</string>
+    <string name="ui_remote_control_pair_title">Enter code from TV</string>
+    <string name="ui_remote_control_pair_subtitle">Make sure to connect to the same Wi-Fi</string>
+    <string name="ui_remote_control_pair_timeout">TV was not found. Make sure both devices are on the same network.</string>
+    <string name="ui_remote_control_connect">Connect</string>
+    <string name="ui_remote_control_connecting">Connecting</string>
+    <string name="ui_remote_control_disconnect">Disconnect</string>
+    <string name="ui_remote_control_keypad_backspace">Backspace</string>
+    <string name="ui_remote_control_keypad_clear">Clear</string>
+    <string name="ui_remote_control_direction_pad">TV directional pad</string>
+    <string name="ui_remote_control_direction_up">Move up</string>
+    <string name="ui_remote_control_direction_down">Move down</string>
+    <string name="ui_remote_control_direction_left">Move left</string>
+    <string name="ui_remote_control_direction_right">Move right</string>
+    <string name="ui_remote_control_direction_confirm">Select</string>
+    <string name="ui_remote_control_pairing_code">Pairing code: %1$s</string>
+    <string name="ui_remote_control_pairing_code_empty">Pairing code is empty</string>
+    <string name="ui_action_add">Add</string>
+    <string name="ui_action_refresh">Refresh</string>
+    <string name="ui_action_save_changes">Save changes</string>
+    <string name="ui_action_delete_epg">Delete EPG</string>
+    <string name="ui_action_pin">Pin</string>
+    <string name="ui_action_unpin">Unpin</string>
+    <string name="ui_action_hide">Hide</string>
+    <string name="ui_action_expand_categories">Expand categories</string>
+    <string name="ui_action_collapse_categories">Collapse categories</string>
+    <string name="ui_action_category_options">Category options</string>
+    <string name="ui_action_play">Play</string>
+    <string name="ui_action_pause">Pause</string>
+    <string name="ui_action_retry">Try again</string>
+    <string name="ui_action_expand">Expand</string>
+    <string name="ui_action_collapse">Collapse</string>
+    <string name="ui_action_next_channel">Next channel</string>
+    <string name="ui_action_previous_channel">Previous channel</string>
+    <string name="ui_action_open_player_panel">Open player details</string>
+    <string name="ui_action_close_player_panel">Close player details</string>
+    <string name="ui_action_scroll_to_current_timeline">Scroll to the current programme</string>
+    <string name="ui_state_loading">Loading</string>
+    <string name="ui_state_expanded">Expanded</string>
+    <string name="ui_state_collapsed">Collapsed</string>
+    <string name="ui_state_pinned">Pinned</string>
+    <string name="ui_theme_add">Add color theme</string>
+    <string name="ui_unsupported_mode">Unsupported UI mode: %1$s</string>
+    <plurals name="ui_duration_seconds">
+        <item quantity="one">%1$d second</item>
+        <item quantity="other">%1$d seconds</item>
+    </plurals>
+    <plurals name="ui_duration_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="ui_never">Never</string>
 </resources>

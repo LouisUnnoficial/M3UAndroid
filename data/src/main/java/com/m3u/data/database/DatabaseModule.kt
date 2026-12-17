@@ -6,10 +6,14 @@ import android.content.Context
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.sqlite.db.SupportSQLiteDatabase
-import com.m3u.data.database.dao.ColorPackDao
+import com.m3u.data.database.dao.ChannelDao
+import com.m3u.data.database.dao.ColorSchemeDao
+import com.m3u.data.database.dao.EpisodeDao
 import com.m3u.data.database.dao.PlaylistDao
-import com.m3u.data.database.dao.StreamDao
-import com.m3u.data.database.example.ColorPackExample
+import com.m3u.data.database.dao.ProgrammeDao
+import com.m3u.data.database.dao.ProviderDao
+import com.m3u.data.database.example.ColorSchemeExample
+import com.m3u.data.extension.security.CredentialVault
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -23,7 +27,8 @@ internal object DatabaseModule {
     @Provides
     @Singleton
     fun provideDatabase(
-        @ApplicationContext context: Context
+        @ApplicationContext context: Context,
+        credentialVault: CredentialVault,
     ): M3UDatabase = Room.databaseBuilder(
         context,
         M3UDatabase::class.java,
@@ -34,7 +39,7 @@ internal object DatabaseModule {
             object : RoomDatabase.Callback() {
                 override fun onCreate(db: SupportSQLiteDatabase) {
                     super.onCreate(db)
-                    ColorPackExample.invoke(db)
+                    ColorSchemeExample.invoke(db)
                 }
             }
         )
@@ -42,13 +47,16 @@ internal object DatabaseModule {
         .addMigrations(DatabaseMigrations.MIGRATION_2_3)
         .addMigrations(DatabaseMigrations.MIGRATION_7_8)
         .addMigrations(DatabaseMigrations.MIGRATION_10_11)
+        .addMigrations(DatabaseMigrations.migration22To23(credentialVault))
+        .addMigrations(DatabaseMigrations.MIGRATION_24_25)
+        .addMigrations(DatabaseMigrations.MIGRATION_25_26)
         .build()
 
     @Provides
     @Singleton
-    fun provideStreamDao(
+    fun provideChannelDao(
         database: M3UDatabase
-    ): StreamDao = database.streamDao()
+    ): ChannelDao = database.channelDao()
 
     @Provides
     @Singleton
@@ -58,7 +66,25 @@ internal object DatabaseModule {
 
     @Provides
     @Singleton
-    fun provideColorPackDao(
+    fun provideProgrammeDao(
         database: M3UDatabase
-    ): ColorPackDao = database.colorPackDao()
+    ): ProgrammeDao = database.programmeDao()
+
+    @Provides
+    @Singleton
+    fun provideEpisodeDao(
+        database: M3UDatabase
+    ): EpisodeDao = database.episodeDao()
+
+    @Provides
+    @Singleton
+    fun provideColorSchemeDao(
+        database: M3UDatabase
+    ): ColorSchemeDao = database.colorSchemeDao()
+
+    @Provides
+    @Singleton
+    fun provideProviderDao(
+        database: M3UDatabase
+    ): ProviderDao = database.providerDao()
 }

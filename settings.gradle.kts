@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("native-load-gradle-plugin")
     repositories {
         gradlePluginPortal()
         google()
@@ -6,7 +7,9 @@ pluginManagement {
         maven("https://plugins.gradle.org/m2/")
     }
 }
+includeBuild("parser")
 dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
         mavenCentral()
@@ -15,20 +18,36 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "M3U"
-include(":androidApp")
-include(":core")
-include(":data")
-include(":material")
 include(
-    ":features:foryou",
-    ":features:setting",
-    ":features:stream",
-    ":features:playlist",
-    ":features:favorite",
-    ":features:crash"
+    ":app:smartphone",
+    ":app:tv"
 )
-include(":benchmark")
+include(":core", ":core:foundation")
+include(
+    ":extension:api",
+    ":extension:runtime",
+    ":extension:transport-android",
+    ":extension:sdk-android",
+)
+include(":data")
+include(
+    ":business:foryou",
+    ":business:favorite",
+    ":business:setting",
+    ":business:playlist",
+    ":business:playlist-configuration",
+    ":business:channel",
+)
+include(
+    ":baselineprofile:smartphone",
+    ":baselineprofile:tv"
+)
 include(":i18n")
-include(":ui")
-include(":dlna")
-include(":codec:lite", ":codec:rich")
+include(":testing:device-benchmark")
+include(":testing:mock-server")
+include(":testing:extension-reference")
+include(":samples:hello-extension")
+include(
+    ":lint:annotation",
+    ":lint:processor"
+)
